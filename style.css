@@ -1,0 +1,186 @@
+/* CSS Boilerplate */
+
+:root {
+    --primary-dark: #BE4D23;
+    --primary-light: #E7602E;
+}
+
+@font-face {
+    font-family: machina;
+    src: url(./font/NeueMachina-Regular.woff2);
+}
+
+@font-face {
+    font-family: manrope;
+    src: url(./font/Manrope-VariableFont_wght.woff2);
+}
+
+* { 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: manrope;
+}
+
+html, 
+body {
+    height: 100%;
+    width: 100%;
+}
+
+main {
+    height: 100%;
+    width: 100%;
+    background: #000000;
+}
+
+.hero-section {
+    height: 100vh;
+    width: 100%;
+    background-image: url(./images/background.svg);
+    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat;
+}
+
+/* Header */
+nav {
+    height: 100px;;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 32px 60px;
+}
+
+nav .logo img {
+    width: 162px;
+}
+
+nav .nav-link-wrapper {
+    background: linear-gradient(to left, hsla(0, 0%, 100%, 0.301), transparent, rgba(255, 255, 255, 0.301));
+    padding: 0.5px;
+    border: none;
+    border-radius: 8px;
+}
+
+nav .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 16px 24px;
+    background: #0C0C0C;
+    border-radius: 8px;
+    /* background: red; */
+}
+
+.nav-links a {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    font-family: machina;
+    font-size: 13px;
+    line-height: 1.2;
+    font-weight: 400;
+}
+
+.nav-links .active {
+    color: white;
+}
+
+.signin-btn {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 14px;
+    border: none;
+    background: transparent;
+}
+
+.hero-items {
+    height: calc(100vh - 100px);
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    padding-inline: 10vw;
+}
+
+.hero-items h4 {
+    color: var(--primary-light);
+    text-transform: uppercase;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.hero-items h1 {
+    color: white;
+    font-size: 64px;
+    font-weight: 500;
+    text-transform: capitalize;
+    font-family: machina;
+    text-align: center;
+    letter-spacing: 0px;
+    line-height: 1.0;
+    letter-spacing: -2px;
+}
+
+/* .hero-items h1 .company {
+    background: #3E190C;
+    height: 10px;
+    border: 1px solid var(--primary-light);
+} */
+
+.hero-items p {
+    font-size: 22px;
+    padding-inline: 140px;
+    text-align: center;
+    color: white;
+    font-weight: 200;
+    line-height: 1.5;
+    word-spacing: 2px;
+    letter-spacing: 1px;
+}
+
+.hero-items .numbers {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.numbers .testimonials-img {
+    display: flex;
+    align-items: center;
+}
+
+.numbers .testimonials-img img {
+    height: 30px;
+    width: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.numbers .number-text {
+    color: rgba(255, 255, 255, 0.700);
+    font-size: 13px;
+    font-weight: 400;
+}
+
+.numbers .number-text span {
+    color: var(--primary-light);
+    font-size: 14px;
+    font-weight: 600;
+    padding-right: 6px;
+}
+
+.hero-items .cta-btn {
+    padding: 12px 40px;
+    background: linear-gradient(to right, var(--primary-light), var(--primary-dark));
+    color: white;
+    border: none;
+    border-radius: 12px;
+}
+
+.hero-items .cta-btn i {
+    padding-left: 6px;
+}
